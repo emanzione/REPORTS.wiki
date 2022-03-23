@@ -29,4 +29,4 @@ Take a look at the `SystemInfoCollector` script for reference.
 ## Senders
 
 In order to be useful, reports must be sent to someone that can process them. A web service, an email, a Trello card, etc: you name it.
-REPORTS comes with two integrated ways to send reports, but you can expand it to fit your needs. If you need to create a new sender, just create a new class and inherit from `SenderBase`. Then assign this new component to the `Senders` field in the `ReportSenderWidget` component. You can have multiple senders, if you desire.
+REPORTS comes with two integrated ways to send reports, but you can expand it to fit your needs. If you need to create a new sender, just create a new class and inherit from `SenderBase`. Then assign this new component to the `Senders` field in the `ReportSenderWidget` component. You can have multiple senders, if you desire: just add multiple entries to the `Senders` list.
