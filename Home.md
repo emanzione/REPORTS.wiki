@@ -6,3 +6,4 @@ If you need help for the software or you just want to discuss about something re
 * Discord: ManHunter#0637
 * Discord Server: [https://discord.gg/pPMKUWjVRy](https://discord.gg/pPMKUWjVRy)
 * Twitter: [@MHLabSoftware](https://twitter.com/MHLabSoftware)
+* Unity Forum: [Thread](https://forum.unity.com/threads/reports-reporting-system.1256916/)
