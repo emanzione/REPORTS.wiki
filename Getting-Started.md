@@ -40,3 +40,5 @@ In order to send the reports somewhere, you need to configure one or more sender
 * `Target email`: your email address where you want to receive reports.
 
 The basic configuration is done: you can now press the `Play` button and test REPORTS!
+
+When you are done, remember that you can use the `ReportWidget` prefab to easily include REPORTS in your own scenes.
