@@ -20,4 +20,23 @@ Reach the `ScreenshotTaker` component in the `ScreenshotTakerWidget` game object
 * `Screenshot Key`: the key to press to take a screenshot to include in the report. `F5` by default.
 
 ## Policies
+
 To edit the policy, you can simply open the `Assets/MHLab/Reports/Samples/Policies/SamplePolicy.txt` asset. REPORTS will load that file automatically through the `FilePolicyLoader` component in the `PolicyWidget` game object.
+
+## Senders
+
+In order to send the reports somewhere, you need to configure one or more senders. The `ReportSenderWidget` game object is the place to go for this. Reach the `ReportSenderWidget` component: `Senders` contains the list of the active senders. By default, `HttpSender` is active but you can switch to `EmailSender` just by dragging the `EmailSender` component on the `Element 0`.
+
+`HttpSender` configuration (if active):
+
+* `Url`: the remote URL you want to send the report to. It requires a listening web server that can process the POST request.
+
+`EmailSender` configuration (if active):
+
+* `Smtp Host`: your SMTP host.
+* `Port`: the SMTP port, `587` by default.
+* `Smtp Username`: username for accessing your SMTP account.
+* `Smtp Password`: password for accessing your SMTP account.
+* `Target email`: your email address where you want to receive reports.
+
+The basic configuration is done: you can now press the `Play` button and test REPORTS!
